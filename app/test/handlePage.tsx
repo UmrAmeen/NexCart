@@ -12,7 +12,6 @@ export default function HandlePage() {
       controllerRef.current.abort();
     }
 
-  
     const controller = new AbortController();
 
     controllerRef.current = controller;
