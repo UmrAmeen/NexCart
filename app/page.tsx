@@ -1,5 +1,6 @@
 import CategoryPage from "./public/category/page";
 import PublicLayout from "./public/layout";
+import TestPage from "./test/page";
 
 export default function HomePage() {
   return (
@@ -8,6 +9,7 @@ export default function HomePage() {
         Category
       </h1>
       <CategoryPage />
+     <TestPage/>
     </PublicLayout>
   );
 }
